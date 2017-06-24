@@ -11,3 +11,4 @@ Welcome to the ML-Co-learning-team wiki!
 - [Dive into Machine Learning with Python Jupyter notebook and scikit-learn ](https://github.com/hangtwenty/dive-into-machine-learning)
 - [4 Self-Study Machine Learning Projects](http://machinelearningmastery.com/self-study-machine-learning-projects/)
 - [Learn Data Science](http://learnds.com/)
+- [Thoughtful Machine Learning: A Test-Driven Approach by Matthew Kirk ](https://www.amazon.com/Thoughtful-Machine-Learning-Test-Driven-Approach/dp/1449374069)
