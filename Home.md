@@ -12,3 +12,4 @@ Welcome to the ML-Co-learning-team wiki!
 - [4 Self-Study Machine Learning Projects](http://machinelearningmastery.com/self-study-machine-learning-projects/)
 - [Learn Data Science](http://learnds.com/)
 - [Advanced Text Analysis with SpaCy and Scikit-Learn](https://github.com/JonathanReeve/advanced-text-analysis-workshop-2017/blob/master/advanced-text-analysis.ipynb)
+- [Document Clustering with Python](http://brandonrose.org/clustering)
