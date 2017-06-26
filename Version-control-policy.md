@@ -6,3 +6,5 @@
 ### SETTING UP GIT 
     $ git config --global user.name "Gregg Pollack" 
     $ git config --global user.email gregg@codeschool.com  
+### References
+- [Course 15 min](https://try.github.io/levels/1/challenges/1)
