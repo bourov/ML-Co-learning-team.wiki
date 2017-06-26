@@ -12,7 +12,7 @@ Project started on 6/25
 
 ## To do
 - Finish patent full text scraping (get all abstracts)
-- Decide continue scraping vs. use offline bulk data for full text
+- Decide continue scraping vs. use offline bulk data vs. use API for full text
 - Set up document clustering
 
 ## References:
