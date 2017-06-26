@@ -3,7 +3,7 @@
 Project started on 6/25
 
 ## Goal
- make an algorithm that can read full text of a group of patents (starting with a CSV of patent numbers), and produce a grouping / clustering, as well as a summary of key words.
+ make an algorithm that can read full text of a group of patents (starting with a [CSV of patent numbers](./Patents/gp-search-20170622-225739.csv)), and produce a grouping / clustering, as well as a summary of key words.
 
 ## To do
 - Finish patent full text scraping (start abstracts)
