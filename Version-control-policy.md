@@ -4,5 +4,5 @@
 ## Tips
 
 ### SETTING UP GIT 
-$ git config --global user.name "Gregg Pollack" 
-$ git config --global user.email gregg@codeschool.com  
+    $ git config --global user.name "Gregg Pollack" 
+    $ git config --global user.email gregg@codeschool.com  
