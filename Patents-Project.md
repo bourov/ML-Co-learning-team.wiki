@@ -18,5 +18,6 @@ Project started on 6/25
 ## References:
 - [US patent office bulk data](http://www.patentsview.org/download/)
 - [Patent database links](https://poldham.github.io/Patent-Databases/)
+- [EPO API for patent download](http://www.epo.org/searching-for-patents/technical/espacenet/ops.html#tab1)
 - [Advanced Text Analysis with SpaCy and Scikit-Learn](https://github.com/JonathanReeve/advanced-text-analysis-workshop-2017/blob/master/advanced-text-analysis.ipynb)
 - [Document Clustering with Python](http://brandonrose.org/clustering)
