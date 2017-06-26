@@ -5,8 +5,13 @@ Project started on 6/25
 ## Goal
  make an algorithm that can read full text of a group of patents (starting with a [CSV of patent numbers](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Patents/gp-search-20170622-225739.csv)), and produce a grouping / clustering, as well as a summary of key words.
 
+## Finished (as of 6/26)
+- Setup BeatifulSoup to scrape abstracts from Google patents, one at a time
+- Research on clustering algorithms, looks like is possible
+
 ## To do
-- Finish patent full text scraping (start abstracts)
+- Finish patent full text scraping (get all abstracts)
+- Decide continue scraping vs. use offline bulk data for full text
 - Set up document clustering
 
 ## References:
