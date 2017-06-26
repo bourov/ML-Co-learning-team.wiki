@@ -3,7 +3,7 @@
 
 ## Tips
 
-### SETTING UP GIT 
+### Setting up git 
     $ git config --global user.name "Gregg Pollack" 
     $ git config --global user.email gregg@codeschool.com  
 ### References
