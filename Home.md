@@ -14,3 +14,4 @@ Welcome to the ML-Co-learning-team wiki!
 - [Dive into Machine Learning with Python Jupyter notebook and scikit-learn ](https://github.com/hangtwenty/dive-into-machine-learning)
 - [4 Self-Study Machine Learning Projects](http://machinelearningmastery.com/self-study-machine-learning-projects/)
 - [Learn Data Science](http://learnds.com/)
+- [Git tutorial in 15 min](https://try.github.io/levels/1/challenges/1)
