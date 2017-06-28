@@ -12,6 +12,7 @@ The finished project consists of a notebook with two main sections. Activities w
 
 ## Finished (as of 6/28)
 - Setup BeatifulSoup to scrape abstracts from Google patents, [one at a time](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Patent%20Reduction.ipynb)
+- Alternative scraping source [through USPTO](https://www.wolframcloud.com/objects/099fae57-53fe-48c1-a899-998720b4c282)
 - Research on clustering algorithms, looks like is possible, see references
 - Offline summary file [first look](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Offline%20Patents.ipynb)
 - [First pass visualization](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Offline%20Patents%20Abstracts.ipynb)
