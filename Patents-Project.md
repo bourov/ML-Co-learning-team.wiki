@@ -16,6 +16,7 @@ The finished project consists of a notebook with two main sections. Activities w
 - Research on clustering algorithms, looks like is possible, see references
 - Offline summary file [first look](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Offline%20Patents.ipynb)
 - [First pass visualization](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Offline%20Patents%20Abstracts.ipynb)
+- Integrated [first iteration](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Patent%20Reduction.ipynb)
 
 ## To do
 - Get all abstracts/finish patent full text scraping
