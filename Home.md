@@ -6,7 +6,7 @@ Welcome to the ML-Co-learning-team wiki!
 
 ## In Progress
 - [Patent analysis project](https://github.com/evansimpson79/ML-Co-learning-team/wiki/Patents-Project) Started on 6/25 
-
+- [ESL classification project](https://github.com/evansimpson79/ML-Co-learning-team/wiki/CEFR-project) Started on 7/1
 ## Completed
 - Code that scrapes the title and abstract from each of the 42 patents from [Google Patents](https://patents.google.com/). 
 
