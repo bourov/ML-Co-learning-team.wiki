@@ -20,7 +20,7 @@ The finished project consists of a notebook with two main sections. Activities w
 - Integrated [first iteration](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/Patent%20Reduction.ipynb)
 
 ## To do
-- Get all abstracts/finish patent full text scraping
+- Finish patent full text scraping
 - Improve document clustering
 
 ## References:
