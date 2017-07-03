@@ -7,6 +7,7 @@ Giuseppe's app needs an algorithm to analyze sentences for complexity and gramma
 ## Finished (as of 7/3)
 
 - [Pre-processing of input data](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/CEFR/CEFR%20-%20Preprocessing.ipynb) (data files also added)
+- First draft of [exploratory data analysis](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/CEFR/CEFR%20-%20Preprocessing%20Anatoly.ipynb)
 
 ## To do
  - Figure out project goals, accuracy levels, etc
