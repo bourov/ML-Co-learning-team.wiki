@@ -9,7 +9,7 @@ Giuseppe's app needs an algorithm to analyze sentences for complexity and gramma
 - [Pre-processing of input data](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/CEFR/CEFR%20-%20Preprocessing.ipynb) (needs link to files)
 
 ## To do
- - ?
+ - Figure out project goals, accuracy levels, etc
 
 ## Resources
 - [Word2vec](https://www.tensorflow.org/tutorials/word2vec)
