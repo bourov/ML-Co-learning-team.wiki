@@ -4,10 +4,10 @@ Giuseppe's app needs an algorithm to analyze sentences for complexity and gramma
 - Phase 1 - classification model
 - Phase 2 - grammar items detection
 
-## Finished (as of 7/3)
+## Finished (as of 7/4)
 
 - [Pre-processing of input data](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/CEFR/CEFR%20-%20Preprocessing.ipynb) (data files also added)
-- First draft of [exploratory data analysis](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/CEFR/CEFR%20-%20Preprocessing%20Anatoly.ipynb)
+- First draft of [exploratory data analysis](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/CEFR/CEFR%20-%20Preprocessing%20Anatoly.ipynb), and same [in Mathematica](https://github.com/evansimpson79/ML-Co-learning-team/blob/master/CEFR/CEFR%20First%20Pass.nb)
 
 ## To do
  - Figure out project goals, accuracy levels, etc
