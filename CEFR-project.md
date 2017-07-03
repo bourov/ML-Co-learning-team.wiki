@@ -1,4 +1,4 @@
-Giuseppe's app needs an algorithm to analyze sentences for complexity and grammar items.  He provided a corpus of sentences pre-labeled by CEFR levels (A1, A2, B1, ... , C2).
+Giuseppe's app needs an algorithm to analyze sentences for complexity and grammar items.  He provided a corpus of sentences pre-labeled by CEFR levels (A1, A2, B1, B2).
 
 ## Goals
 - Phase 1 - classification model
@@ -16,9 +16,6 @@ Giuseppe's app needs an algorithm to analyze sentences for complexity and gramma
 - [Download GloVe](https://nlp.stanford.edu/projects/glove/)
 - [Download word2vec already trained via a Wikipedia dump](https://github.com/idio/wiki2vec)
 - [Gensim](https://radimrehurek.com/gensim/)
-
-
-Tutorial: how to create a word2vec via Wikipedia dump: http://
-- [Use GloVe + Keras for a classification problem (need GPU)](https://github.com/textminingonline.com/training-word2vec-model-on-english-wikipedia-by-gensim)
-   fchollet/keras/blob/master/examples/pretrained_word_embeddings.py
- Sentiment analysis with GloVe (need GPU)://github.com/fastai/courses/blob/
+- [Tutorial: how to create a word2vec via Wikipedia dump](http://textminingonline.com/training-word2vec-model-on-english-wikipedia-by-gensim)
+- [Use GloVe + Keras for a classification problem (need GPU)](https://github.com/fchollet/keras/blob/master/examples/pretrained_word_embeddings.py)
+- [Sentiment analysis with GloVe (need GPU)](http://github.com/fastai/courses/blob/master/deeplearning1/nbs/lesson5.ipynb)
